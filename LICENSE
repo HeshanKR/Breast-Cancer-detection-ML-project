@@ -1,28 +1,35 @@
+# Copyright
+
 Copyright (c) 2025 Heshan Ratnaweera
 
 All rights reserved.
 
-Acknowledgement
-This repository contains work produced for the 5DATA002W.2 coursework at the University of Westminster.
-The original dataset and coursework materials are the property of the course/module owner: University of Westminster.
-Those materials are included here for educational/coursework demonstration only and remain subject to the owner’s terms and any applicable privacy or institutional restrictions.
+# Acknowledgement
 
-License and restrictions
-No part of this repository — including code, notebooks, data files, figures, documentation, or derived works — may be used, copied, modified, published, distributed, transmitted, displayed, or otherwise exploited in whole or in part without prior written permission from:
-- The copyright holder: Heshan Ratnaweera <heshan.ratnaweera@gmail.com>
-AND
+This repository contains work produced for the 5DATA002W.2 coursework at the University of Westminster.  
+The original dataset and coursework materials are the property of the course/module owner: University of Westminster.  
+Those materials are included here for educational/coursework demonstration only and remain subject to the owner's terms and any applicable privacy or institutional restrictions.
+
+# License and Restrictions
+
+No part of this repository — including code, notebooks, data files, figures, documentation, or derived works — may be used, copied, modified, published, distributed, transmitted, displayed, or otherwise exploited in whole or in part without prior written permission from:  
+- The copyright holder: Heshan Ratnaweera <heshan.ratnaweera@gmail.com>  
+- **AND**  
 - The coursework/data owner: University of Westminster.
 
-To request permission to reuse any content from this repository, contact the copyright holder and the coursework/data owner providing:
-- A description of the material you wish to use.
-- The proposed use (commercial, research, teaching, redistribution, etc.).
-- Any intended recipients or publication outlets.
+To request permission to reuse any content from this repository, contact the copyright holder and the coursework/data owner providing:  
+1. A description of the material you wish to use.  
+2. The proposed use (commercial, research, teaching, redistribution, etc.).  
+3. Any intended recipients or publication outlets.
 
-Data use note
+# Data Use Note
+
 Patient or clinical data may be subject to legal, ethical, or institutional constraints. Do not redistribute raw dataset files or any data that could identify individuals unless you have explicit written authorization from the data owner and have satisfied all applicable data protection requirements.
 
-Third-party components
+# Third-Party Components
+
 This repository may include or reference third-party libraries or materials governed by their own licenses. Those components remain governed by their original licenses; obtaining permission from the copyright holder of this repository does not alter third-party license obligations.
 
-No warranty
+# No Warranty
+
 This material is provided "as is", without warranty of any kind. The copyright holder and coursework/data owner are not liable for any claims or damages arising from use of this repository.
